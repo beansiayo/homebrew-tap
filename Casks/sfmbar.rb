@@ -1,6 +1,6 @@
 cask "sfmbar" do
-  version "1.1.2"
-  sha256 "eb8d463ebee6e54313b5dda10bb1dfe3dbc2b08ee848c598cba4e139952bdcb4"
+  version "1.1.3"
+  sha256 "a81828fe06da9e26c563b6ba0ec2c6f5ca3eb0261400498f7b51ae4db0f46b2c"
 
   url "https://github.com/beansiayo/SFMBar/releases/download/v#{version}/SFMBar-#{version}-macos-universal.zip"
   name "SFMBar"
